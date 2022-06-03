@@ -1,0 +1,5 @@
+JavaScript is a loosely typed language and is a dynamic language, this means that variables can be of all types. A number 7 can be both an int, char, and string. There are 6 primitive data types that you can assign in JavaScript, the first is undefined, which leaves the var ambiguous, the next is boolean, then Number/ Int, String/Char, BigInt, and lastly Symbol. The symbol is a special data type, it allows for a unique identifier to be applied to an object.
+
+After the primitives come to the Structural data types, this is an Object and Functions. Lastly, there is a special Structural root primitive, which is NULL.
+
+There are also Data Structures in JavaScript too, which are Set and Map. They both deal with objects, where Set represents a set of objects and Map assigns a value to an object. Both also have a weak version called WeakSet and WeakMap, for WeakMap this makes it so that the object key cant be enumerated over and helps with garbage collection optimization. Sets can contain things outside of objects but WeakSet can only contain objects.
