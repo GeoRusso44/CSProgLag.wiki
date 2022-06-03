@@ -1,0 +1,7 @@
+The journal is going to focus more on the Library side of JavaScript. The first thing to establish is what a library is, it's a collection of different (useful) functions that help accomplish some task. One of the most commonly used libraries in any language is Math, it contains functions like round, square root, log, max, and much more common arithmetic. Another really useful library is jQuery, it is used in around half of all websites and helps separate the HTML and javaScript.
+
+There are tons of really useful libraries that are available, when a novel problem shows up someone will likely make a new library or framework to help with that problem. Programming culture is to work together so as long as people were to solve problems with code someone will help by making libraries to use.
+
+The idea of having a library is the same as writing a page in code and exporting it into another frame to use as we did with calculating hand data in the lab. One 'library we used was to read and write the JSON data, the next was to unpack that data and put it into an array, the next parsed through and got specific values, and the last one used all the previous one to give a final result.
+
+https://mathjs.org/docs/
