@@ -1,0 +1,7 @@
+Python is very similar in design to javaScript with the supported paradigms. Python supports three types, Object-Oriented Programming, Procedure Oriented Programming, and lastly Functional programming. The benefits of Object Programming are abstraction, real-world relations, and code reusability. It has some disadvantages too, that being data protection and slower speeds.
+
+Procedural programming which is more like C has the advantages of code reusability, the most common and general-purpose style of programming so it's very familiar and easily interpreted source code. Unlike Object-Oriented it's not as useful for real-world objects, but similarly, it's bad at data protection. Its nature makes it very versatile but that makes coding it harder than other paradigms.
+
+Finally, there is Functional programming, this one main goal is what to solve rather than how to solve it. The benefit of this is the ease of understanding the code, this makes programming easier and makes debugging and testing easier. The downside is poor performance due to being so high level.
+
+Like the other languages we have learned in this class each paradigm has a boon and a disadvantage to them but they are used together giving the best of all worlds.
